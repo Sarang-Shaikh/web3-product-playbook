@@ -6,7 +6,7 @@
 | **Product** | Cafe loyalty using tokens and badges |
 | **Scope** | A shared loyalty network across 5 cafes |
 | **How** | Built on weekends with a developer, on a timeline of about 1 month |
-| **Status** | In progress |
+| **Status** | Side project, pilot design |
 | **My role** | Product owner and business analyst |
 
 ## 1. Why this product
@@ -20,7 +20,7 @@ Applying the [5-question test](01-when-to-use-a-blockchain.md).
 | # | Question | Answer | Note |
 |---|---|---|---|
 | 1 | Several independent parties write to the record? | Yes | 5 cafes issue stamps |
-| 2 | No single operator they all trust? | Yes | No cafe wants a competitor to hold the ledger |
+| 2 | No single operator they all trust? | Yes | Independent cafes are unlikely to let a competitor hold the ledger |
 | 3 | Verifiable by outsiders? | Partly | Cafes can check each other's issuance |
 | 4 | An asset users hold themselves? | Yes | Stamps and badges belong to the member |
 | 5 | Tolerates public data, fees and irreversibility? | Yes | No personal data on-chain, low value, fees sponsored |
@@ -64,9 +64,9 @@ The shared, verifiable record is what makes periodic settlement possible without
 | Redemption rate | Whether the reward is felt |
 | Cafe owner effort per week | Whether it survives after the pilot |
 
-## 6. What I am learning
+## 6. Working principles for the build
 
-| Lesson | Detail |
+| Principle | Detail |
 |---|---|
 | The chain is the smallest part | Most of the work is onboarding, counter flow and cafe agreement |
 | Hide the crypto | The customer should experience a stamp card, not a wallet |

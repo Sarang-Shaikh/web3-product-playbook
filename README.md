@@ -1,5 +1,6 @@
 # :chains: Web3 Product Playbook
 
+[![Docs check](https://github.com/Sarang-Shaikh/web3-product-playbook/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Sarang-Shaikh/web3-product-playbook/actions/workflows/docs-check.yml)
 ![Chapters](https://img.shields.io/badge/chapters-6-0F766E?style=flat-square)
 ![Audience](https://img.shields.io/badge/for-product%20managers%20and%20BAs-2563EB?style=flat-square)
 ![Not advice](https://img.shields.io/badge/not-investment%20or%20legal%20advice-475569?style=flat-square)

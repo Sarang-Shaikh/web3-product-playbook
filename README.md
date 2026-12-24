@@ -18,6 +18,8 @@ A product and business analysis playbook for blockchain and crypto products. It 
 | 5 | :shield: [Risk and compliance](05-risk-and-compliance.md) | What can go wrong and who will ask? | 10-risk register, 10 compliance questions, privacy on an immutable ledger, first-hour runbook |
 | 6 | :coffee: [Case: BeanPass](06-case-beanpass.md) | What does this look like on a real small product? | A shared loyalty network across 5 cafes, run through the playbook |
 
+New to the terms? The [glossary](glossary.md) defines 60 of them in plain English, each linked to the chapter where it is used.
+
 ## 7 positions this playbook takes
 
 1. **Most products do not need a chain.** Run the test first.

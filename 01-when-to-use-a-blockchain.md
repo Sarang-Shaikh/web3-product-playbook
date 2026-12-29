@@ -14,6 +14,36 @@
 
 4 or 5 yes answers: a chain is worth evaluating. 3 or fewer: a conventional system will be cheaper, faster and easier to change.
 
+### Decision tree
+
+The same 5 questions as a flowchart. Start at the top and stop at the first no.
+
+```mermaid
+flowchart TD
+    Start(["Product idea"]) --> Q1{"1. Do several independent parties<br/>need to write to the same record?"}
+    Q1 -- No --> E1["Do not use a blockchain.<br/>One party writes, so use a database."]
+    Q1 -- Yes --> Q2{"2. Do those parties lack a single<br/>operator they all trust?"}
+    Q2 -- No --> E2["Do not use a blockchain.<br/>Use a shared database run by that operator."]
+    Q2 -- Yes --> Q3{"3. Does the record need to be<br/>verifiable by outsiders?"}
+    Q3 -- No --> E3["Use a database with an audit log.<br/>Signed entries are enough for the parties."]
+    Q3 -- Yes --> Q4{"4. Is there an asset or right that users<br/>should hold and move themselves?"}
+    Q4 -- No --> E4["Use a database with an audit log.<br/>Keep balances in your own system."]
+    Q4 -- Yes --> Q5{"5. Can the product tolerate public data,<br/>transaction fees and irreversible writes?"}
+    Q5 -- No --> E5["Do not use a blockchain.<br/>Stop here."]
+    Q5 -- Yes --> E6["Use a blockchain.<br/>Go to section 4 to choose where to run it."]
+```
+
+| First no at | Verdict | What to build instead |
+|---|---|---|
+| Question 1 | Do not use | A database |
+| Question 2 | Do not use | A shared database run by the trusted operator |
+| Question 3 | Use a database with an audit log | Signed logs or an audit trail |
+| Question 4 | Use a database with an audit log | Account balances in your own system |
+| Question 5 | Do not use | Stop here |
+| No question, all 5 are yes | Use | n/a |
+
+The tree is the strict reading of the test: one no ends it. The score above is more forgiving. If the tree stops you but you still have 4 yes answers, or an answer is "partly", treat the idea as worth evaluating and check it against the worked decisions in section 5.
+
 ## 2. What a chain gives and what it costs
 
 | Gives | Costs |

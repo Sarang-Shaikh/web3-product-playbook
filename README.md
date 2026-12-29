@@ -11,7 +11,7 @@ A product and business analysis playbook for blockchain and crypto products. It 
 
 | # | Chapter | Answers | Contains |
 |---|---|---|---|
-| 1 | :question: [When to use a blockchain](01-when-to-use-a-blockchain.md) | Does this product need a chain at all? | 5-question test, 7 product types, 5 worked decisions, the hybrid default |
+| 1 | :question: [When to use a blockchain](01-when-to-use-a-blockchain.md) | Does this product need a chain at all? | 5-question test, decision tree, 7 product types, 5 worked decisions, the hybrid default |
 | 2 | :purse: [Wallets and onboarding](02-wallets-and-onboarding.md) | How do normal people get in? | 4 custody models, onboarding funnel, 6 friction fixes, 7 wallet requirements |
 | 3 | :coin: [Token design](03-token-design.md) | What should the token do? | 4 token types, purpose test, design sheet, sources and sinks, 6 regulatory red flags |
 | 4 | :page_with_curl: [Smart contract requirements](04-smart-contract-requirements.md) | How do you specify code that cannot be patched? | Roles, 7 functions, 7 invariants, 7 failure classes, assurance plan |
